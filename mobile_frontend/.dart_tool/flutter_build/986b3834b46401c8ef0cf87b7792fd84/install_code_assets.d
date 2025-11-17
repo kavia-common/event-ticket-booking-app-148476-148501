@@ -1,0 +1,1 @@
+ /home/kavia/workspace/code-generation/event-ticket-booking-app-148476-148501/mobile_frontend/.dart_tool/flutter_build/986b3834b46401c8ef0cf87b7792fd84/native_assets.json: 
