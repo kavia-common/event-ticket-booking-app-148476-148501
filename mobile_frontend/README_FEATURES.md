@@ -5,6 +5,12 @@
 - Seat selection: placeholder grid with selectable seats
 - Networking: http client with JSON handling
 - JWT storage: SharedPreferences
-- Backend base URL: https://vscode-internal-28739-beta.beta01.cloud.kavia.ai:3001
+- Backend base URL:
+  - Read from `.env` key `API_BASE_URL` if present
+  - Fallback: https://vscode-internal-28739-beta.beta01.cloud.kavia.ai:3001
 
-No additional environment variables are required; the preview base URL is embedded for this environment.
+Environment
+- Provide an `.env` file at project root with:
+  API_BASE_URL=https://<your-backend-host>:3001
+
+If `.env` is absent, the app uses the fallback URL above.
